@@ -5,6 +5,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
+import { z } from "zod";
 import { defaultLang, locales } from "../src/lib/i18n";
 import * as S from "../src/lib/schemas";
 
@@ -20,7 +21,7 @@ function check(schema: any, lang: string, rel: string) {
     const r = schema.safeParse(fm.data);
     if (!r.success) {
       const msgs = r.error.issues
-        .map((i) => `  - field "${i.path.join(".") || "(top)"}": ${i.message}`)
+        .map((i: z.ZodIssue) => `  - field "${i.path.join(".") || "(top)"}": ${i.message}`)
         .join("\n");
       errors.push(`Content error in content/${rel}_${lang}.md\n${msgs}`);
     }
