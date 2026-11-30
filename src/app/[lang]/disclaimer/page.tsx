@@ -10,7 +10,7 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
   const { lang } = await params;
   if (!isLang(lang)) notFound();
   const site = getSite(lang);
-  const p = getPage(S.page, lang, "pages/disclaimer.md");
+  const p = getPage(S.page, lang, "pages/disclaimer");
   if (!p) notFound();
   return (
     <div>
