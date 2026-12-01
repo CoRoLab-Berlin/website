@@ -5,5 +5,5 @@ description: >-
 
   ![overview](https://prof.bht-berlin.de/fileadmin/_processed_/1/b/csm_Unbenannt_05b62777dc.png)
 
-  Weitere Details zum den Modulen des Studiengangs lassen sich im [Modulhandbuch](https://www.bht-berlin.de/fileadmin/studiengang/modulhandbuch/b-hrob/2021_Modulhandbuch_zur_Studien-_und_Pruefungsordnung_2018.pdf) finden
+  Further Details can be found in the program's [Curriculum](https://www.bht-berlin.de/fileadmin/studiengang/modulhandbuch/b-hrob/2021_Modulhandbuch_zur_Studien-_und_Pruefungsordnung_2018.pdf).
 ---
