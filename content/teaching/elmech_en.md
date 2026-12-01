@@ -2,29 +2,29 @@
 title: Foundations of Electromechanics
 semester: Winter Period
 sws: 4 Lecture + 1 Excerise
-description: 
-image:
-link: 
+description: Understand the simiarities in the fundamentals of mechanical and electrical systems 
+# image:
+# link: 
 order: 0
 ---
 
-## Qualifikationsziele:
+## Learning Objectives
 
-Die Studierenden:
+Students will:
 
-- Kennen elektrische und mechanische Größen, deren Einheiten sowie die grundlegenden Zusammenhänge zwischen ihnen
-- Können energetische Betrachtungen anstellen und sowohl Energieverluste als auch Energieumwandlungen berechnen
-- Die Ordnung elektronischer, mechanischer und kombinierter Systeme bestimmen
-- Freiheitsgrade bei offenen und geschlossenen kinematischen bestimmen
-- Analogien zwischen elektronischen und mechanischen Systemen herstellen
-- Einfache Differentialgleichungen verstehen (als Übung zu Mathematik I und im Vorgriff auf Mathematik II)
-- Können fachübergreifend denken und effizient in Gruppen zusammenarbeiten
+- Know electrical and mechanical quantities, their units, and the fundamental relationships between them
+- Be able to perform energy analysis and calculate both energy losses and energy conversions
+- Determine the order of electronic, mechanical, and combined systems
+- Determine degrees of freedom in open and closed kinematic chains
+- Establish analogies between electronic and mechanical systems
+- Understand simple differential equations (as practice for Mathematics I and preview of Mathematics II)
+- Be able to think interdisciplinary and work efficiently in groups
 
-## Inhalte:
+## Contents
 
-- Elektrische und mechanische (und akustische) Größen (Widerstand, …)
-- Bewegungsgleichungen, Resonanzen
-- Kirchhoffsches Gesetz, Prinzip von d‘Alembert
-- Analogien (Widerstand, Induktivität/Masse, …)
-- Freiheitsgrade, Energie (-umwandlung, -erhaltung, -verlust)
-- Elektrische/mechanische/akustische Systeme mit 1, 2, .. Freiheitsgraden
+- Electrical and mechanical (and acoustic) quantities (resistance, …)
+- Equations of motion, resonances
+- Kirchhoff's laws, d'Alembert's principle
+- Analogies (resistance, inductance/mass, …)
+- Degrees of freedom, energy (conversion, conservation, loss)
+- Electrical/mechanical/acoustic systems with 1, 2, .. degrees of freedom

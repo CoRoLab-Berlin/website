@@ -2,13 +2,13 @@
 title: Elektromechanische Grundlagen
 semester: Wintersemester
 sws: 4 Vorlesungen + 1 Übung
-description: 
-image:
-link: 
+description: Verstädnis für die ähnlichen fundamentalen Strukturen von mechanischen und elektrischen Systemen
+# image:
+# link: 
 order: 0
 ---
 
-## Qualifikationsziele:
+## Qualifikationsziele
 
 Die Studierenden:
 
@@ -20,7 +20,7 @@ Die Studierenden:
 - Einfache Differentialgleichungen verstehen (als Übung zu Mathematik I und im Vorgriff auf Mathematik II)
 - Können fachübergreifend denken und effizient in Gruppen zusammenarbeiten
 
-## Inhalte:
+## Inhalte
 
 - Elektrische und mechanische (und akustische) Größen (Widerstand, …)
 - Bewegungsgleichungen, Resonanzen
