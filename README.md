@@ -1,5 +1,7 @@
 # CoRoLab website
 
+[link to github.io](https://corolab-berlin.github.io/website/en/)
+
 React (Next.js) + Tailwind, bilingual (EN/DE), hosted on GitHub Pages.
 **All text lives in `content/` – nobody needs to touch code to change it.**
 
