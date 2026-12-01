@@ -16,7 +16,7 @@ export type Entry<T> = {
 };
 
 function readFile(lang: Lang, rel: string) {
-  const file = path.join(CONTENT_DIR, lang, rel);
+  const file = path.join(CONTENT_DIR, `${rel}_${lang}.md`);
   if (!fs.existsSync(file)) return null;
   return matter(fs.readFileSync(file, "utf8"));
 }
@@ -33,7 +33,7 @@ export function parse<T extends z.ZodTypeAny>(
     const msgs = r.error.issues
       .map((i) => `  - field "${i.path.join(".") || "(top)"}": ${i.message}`)
       .join("\n");
-    throw new Error(`Content error in content/${lang}/${rel}\n${msgs}`);
+    throw new Error(`Content error in content/${rel}_${lang}.md\n${msgs}`);
   }
   return r.data;
 }
@@ -57,23 +57,23 @@ function load<T extends z.ZodTypeAny>(schema: T, lang: Lang, rel: string) {
 /** All slugs that exist in any language (so a page never disappears). */
 function slugs(dir: string): string[] {
   const set = new Set<string>();
-  for (const l of fs.readdirSync(CONTENT_DIR)) {
-    const d = path.join(CONTENT_DIR, l, dir);
-    if (!fs.existsSync(d)) continue;
-    for (const f of fs.readdirSync(d))
-      if (f.endsWith(".md") && !f.startsWith("_")) set.add(f.replace(/\.md$/, ""));
+  const d = path.join(CONTENT_DIR, dir);
+  if (!fs.existsSync(d)) return [];
+  for (const f of fs.readdirSync(d)) {
+    const match = f.match(/^(.+)_([a-z]{2})\.md$/);
+    if (match && !match[1].startsWith("_")) set.add(match[1]);
   }
   return [...set].sort();
 }
 
 export function getSite(lang: Lang): S.Site {
-  const r = load(S.site, lang, "site.md");
-  if (!r) throw new Error(`content/${lang}/site.md is missing`);
+  const r = load(S.site, lang, "site");
+  if (!r) throw new Error(`content/site_${lang}.md is missing`);
   return r.data;
 }
 
 export function getSection(lang: Lang, name: string) {
-  return load(S.section, lang, `${name}/_index.md`);
+  return load(S.section, lang, `${name}/_index`);
 }
 
 export function getPage<T extends z.ZodTypeAny>(schema: T, lang: Lang, rel: string) {
@@ -87,7 +87,7 @@ export function getCollection<N extends S.CollectionName>(
   const schema = S.collections[name];
   const out: Entry<z.infer<(typeof S.collections)[N]>>[] = [];
   for (const slug of slugs(name)) {
-    const r = load(schema, lang, `${name}/${slug}.md`);
+    const r = load(schema, lang, `${name}/${slug}`);
     if (r) out.push({ slug, ...r } as Entry<z.infer<(typeof S.collections)[N]>>);
   }
   return out;

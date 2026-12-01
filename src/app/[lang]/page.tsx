@@ -9,7 +9,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
   const { lang: l } = await params;
   if (!isLang(l)) return null;
   const lang = l;
-  const home = getPage(S.home, lang, "pages/home.md");
+  const home = getPage(S.home, lang, "pages/home");
   const site = getSite(lang);
   if (!home) return null;
   const { data, body } = home;
