@@ -4,7 +4,7 @@ description: >-
   The IFAF project BIOKIT develops a real-time motion analysis tool to enhance
   therapy for musculoskeletal disorders with precise feedback.
 timespan: 2023 - 2025
-status: Active
+status: Completed
 images:
   - >-
     https://www.ifaf-berlin.de/media/resized/240425-mgasch-DSCF9679-967x540-c-center.jpg

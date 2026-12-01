@@ -4,7 +4,7 @@ description: >-
   The BackBooster passive exoskeleton is optimized and a meaningful evaluation
   process is developed and verified.
 timespan: 2023 - 2025
-status: Active
+status: Completed
 images:
   - 'https://www.ifaf-berlin.de/media/resized/7S_5204-1432x800-c-center.jpg'
 ---

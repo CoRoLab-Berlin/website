@@ -2,7 +2,7 @@
 title: 'BROMMI:TAK'
 description: Bioinspired redundant elephants trunk completely driven by fluidic muscles.
 timespan: 2009 - 2012
-status: Funding expires
+status: Completed
 images:
   - 'https://www.biokon.de/wp-content/uploads/oldSite/BROMMI-470x313Px.jpg'
 ---

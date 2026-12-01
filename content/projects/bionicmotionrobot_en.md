@@ -4,7 +4,7 @@ description: >-
   The lightweight pneumatic robot has 12 DOF and can carry 3 kg, which is its
   own weight.
 timespan: 2015 - 2020
-status: Funding expires in December 2020
+status: Completed
 images:
   - >-
     https://www.festo.com/media/cms/central/media/editorial/img/cc/bionicmotionrobot-octopusgripper-00379-festo_fix1920x880.webp

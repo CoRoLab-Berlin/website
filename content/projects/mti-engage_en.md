@@ -4,7 +4,7 @@ description: >-
   Basic research in the field of human-centered human-robot interaction for
   demographic change.
 timespan: 2015 - 2020
-status: Funding expires in April 2020
+status: Completed
 images:
   - 'https://www.interaktive-technologien.de/bilder/projekte/mti-engage.jpg'
 ---

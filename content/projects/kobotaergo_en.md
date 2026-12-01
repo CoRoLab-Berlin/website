@@ -4,7 +4,7 @@ description: >-
   Adaptive collaborative robot as age-matched attendant for ergonomic and
   flexible material handling.
 timespan: 2013 - 2016
-status: Funding expires
+status: Completed
 images:
   - 'https://www.interaktive-technologien.de/bilder/projekte/kobotaergo.jpg'
 ---

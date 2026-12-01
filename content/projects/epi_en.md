@@ -4,7 +4,7 @@ description: >-
   Decoding the catapult start of the locust's hind legs and transferring it to
   an exoskeleton.
 timespan: 2019 - 2021
-status: Funding expires in September 2021
+status: Completed
 images:
   - >-
     https://www.ifaf-berlin.de/media/resized/EPI_Gruppenfoto_DSC175841-HTW-Berlin_Alexander-Rentsch_1280x853-1432x800-c-center.jpg

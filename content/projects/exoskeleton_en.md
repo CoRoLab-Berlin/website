@@ -4,7 +4,7 @@ description: >-
   Development of an exoskeleton as a lifting aid for physically heavy and
   monotonously repetitive tasks.
 timespan: 2016 - 2019
-status: Funding expires
+status: Completed
 images:
   - >-
     https://projekt.bht-berlin.de/fileadmin/_processed_/c/5/csm_Exoskelett_Hebeunterstuetzung_2_cefcbba9b1.jpeg
