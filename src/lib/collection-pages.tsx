@@ -9,7 +9,9 @@ import { isLang, locales, type Lang } from "@/lib/i18n";
 
 type Name = "projects" | "hardware" | "work" | "teaching";
 
-export function listPage(name: Name) {
+type CardRenderer = (entry: any, lang: string) => React.ReactNode;
+
+export function listPage(name: Name, cardRenderer?: CardRenderer) {
   return async function Page({ params }: { params: Promise<{ lang: string }> }) {
     const { lang: l } = await params;
     if (!isLang(l)) notFound();
@@ -29,22 +31,28 @@ export function listPage(name: Name) {
         <PageHeading title={section?.data.title ?? site.nav[name]} intro={section?.data.description} />
         {section?.fallback && <NotTranslated text={site.ui.notTranslated} />}
         <CardGrid>
-          {entries.map((e) => {
-            const hasPage = !!e.body || name === "projects";
-            const external = !hasPage && e.data.link;
-            return (
-              <Card
-                key={e.slug}
-                title={e.data.title}
-                description={e.data.description}
-                image={e.data.image ?? e.data.images?.[0]}
-                meta={e.data.timespan}
-                badge={e.data.status}
-                href={hasPage ? `/${lang}/${name}/${e.slug}/` : external ? e.data.link : undefined}
-                external={!!external}
-              />
-            );
-          })}
+          {entries.map((e) =>
+            cardRenderer ? (
+              cardRenderer(e, lang)
+            ) : (
+              (() => {
+                const hasPage = !!e.body || name === "projects";
+                const external = !hasPage && e.data.link;
+                return (
+                  <Card
+                    key={e.slug}
+                    title={e.data.title}
+                    description={e.data.description}
+                    image={e.data.image ?? e.data.images?.[0]}
+                    meta={e.data.timespan}
+                    badge={e.data.status}
+                    href={hasPage ? `/${lang}/${name}/${e.slug}/` : external ? e.data.link : undefined}
+                    external={!!external}
+                  />
+                );
+              })()
+            )
+          )}
         </CardGrid>
       </div>
     );
