@@ -18,12 +18,7 @@ export function Card({ title, description, image, href, external, meta, badge, o
     <>
       {image && (
         <div className="relative aspect-[3/2] overflow-hidden bg-ink-900">
-          <Img src={image} alt="" className={`h-full w-full object-cover ${
-            objectPosition === "center" ? "object-center": 
-            objectPosition === "top" ? "object-top":
-            objectPosition === "bottom" ? "object-bottom":
-            "object-center"
-          } transition duration-300 group-hover:scale-105`} />
+          <Img src={image} alt="" className={`h-full w-full object-cover object-${objectPosition} transition duration-300 group-hover:scale-105`} />
         </div>
       )}
       <div className="flex flex-1 flex-col p-5">
