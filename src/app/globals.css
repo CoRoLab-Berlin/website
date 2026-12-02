@@ -83,6 +83,12 @@ body {
   --tw-prose-quotes: var(--color-ink-100);
   --tw-prose-th-borders: var(--color-ink-700);
   --tw-prose-td-borders: var(--color-ink-800);
+  a {
+    /*unclear how the teh tw-prose- things should work. at least locally they do not seem to have
+    an effect on the things defined in the Markdown.tsx*/
+    color: var(--accent);
+    text-decoration: none;
+  }
 }
 
 /* header logo: dark-text version on dark theme, original on light */
@@ -90,8 +96,3 @@ body {
 .logo-light { display: none; }
 :root[data-theme="light"] .logo-dark { display: none; }
 :root[data-theme="light"] .logo-light { display: block; }
-
-a {
-  text-decoration: none;
-  color: var(--accent);
-}
