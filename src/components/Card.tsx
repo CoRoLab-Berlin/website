@@ -9,16 +9,16 @@ type Props = {
   external?: boolean;
   meta?: string;
   badge?: string;
-  objectPosition?: "center" | "top" | "bottom";
+  imagePosition?: "center" | "top" | "bottom";
 };
 
 /** Generic tile used for hardware, projects, work and teaching. */
-export function Card({ title, description, image, href, external, meta, badge, objectPosition = "center" }: Props) {
+export function Card({ title, description, image, href, external, meta, badge, imagePosition = "center" }: Props) {
   const inner = (
     <>
       {image && (
         <div className="relative aspect-[3/2] overflow-hidden bg-ink-900">
-          <Img src={image} alt="" className={`h-full w-full object-cover object-${objectPosition} transition duration-300 group-hover:scale-105`} />
+          <Img src={image} alt="" className={`h-full w-full object-cover object-${imagePosition} transition duration-300 group-hover:scale-105`} />
         </div>
       )}
       <div className="flex flex-1 flex-col p-5">

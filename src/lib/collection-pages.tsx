@@ -48,7 +48,7 @@ export function listPage(name: Name, cardRenderer?: CardRenderer) {
                     badge={e.data.status}
                     href={hasPage ? `/${lang}/${name}/${e.slug}/` : external ? e.data.link : undefined}
                     external={!!external}
-                    objectPosition={e.data.objectPosition}
+                    imagePosition={e.data.imagePosition}
                   />
                 );
               })()

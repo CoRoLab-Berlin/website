@@ -21,6 +21,7 @@ export const project = z.object({
   timespan: text.optional(), // e.g. "2019 - 2021"
   status: text.optional(), // e.g. "Active", "Completed"
   images: z.array(text).optional(),
+  imagePosition: text.optional(),
   link: text.optional(),
   order: z.number().optional(),
 });
@@ -29,6 +30,7 @@ export const hardware = z.object({
   title: text,
   description: text.optional(),
   image: img,
+  imagePosition: text.optional(),
   order: z.number().optional(),
 });
 
@@ -36,6 +38,7 @@ export const work = z.object({
   title: text,
   description: text.optional(),
   image: img,
+  imagePosition: text.optional(),
   link: text.optional(),
   order: z.number().optional(),
 });
@@ -45,6 +48,7 @@ export const team = z.object({
   role: text,
   description: text.optional(),
   image: img,
+  imagePosition: text.optional(),
   extern: text.optional(), // external affiliation shown in brackets, e.g. HTW
   scholar: text.optional(), // Google Scholar URL
   website: text.optional(),
@@ -58,6 +62,7 @@ export const teaching = z.object({
   sws: z.union([z.number(), text]).optional(),
   description: text.optional(),
   image: img,
+  imagePosition: text.optional(),
   link: text.optional(), // module handbook
   order: z.number().optional(),
 });
