@@ -1,7 +1,7 @@
 ---
 title: Foundations of Electromechanics
 semester: Winter Period
-sws: 4 Lecture + 1 Excerise
+sws: 4 Units Lecture + 1 Unit Excerise
 description: Understand the simiarities in the fundamentals of mechanical and electrical systems 
 # image:
 # link: 

@@ -2,7 +2,7 @@
 title: Systemanalyse und Systemmodellierung 
 # Systems Analysis and System Modeling
 semester: Sommersemster
-sws: 3 Vorlesung + 1 Übung
+sws: 3 SWS Vorlesung + 1 SWS Übung
 description: Grundlagen der mathematischen Beschreibung dynamischer Roboter Systeme
 # image:
 # link: 

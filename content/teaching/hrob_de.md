@@ -2,7 +2,7 @@
 title: Humanoide Robotik
 # Humanoid Robotics
 semester: Wintersemester
-sws: 2 Vorlesungen + 2 Übung
+sws: 2 SWS Vorlesungen + 2 SWS Übung
 description: Implementierung eines Standregelers für einen Humanoiden Roboter
 # image:
 # link: 

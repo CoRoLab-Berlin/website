@@ -1,7 +1,7 @@
 ---
 title: Elektromechanische Grundlagen
 semester: Wintersemester
-sws: 4 Vorlesungen + 1 Übung
+sws: 4 SWS Vorlesungen + 1 SWS Übung
 description: Verstädnis für die ähnlichen fundamentalen Strukturen von mechanischen und elektrischen Systemen
 # image:
 # link: 

@@ -1,7 +1,7 @@
 ---
 title: Systems Analysis and System Modeling
 semester: Summer Term
-sws: 3 Lecture + 1 Exercise
+sws: 3 Units Lecture + 1 Units Exercise
 description: Fundamentals of the mathematical description of dynamic robot systems
 # image:
 # link: 

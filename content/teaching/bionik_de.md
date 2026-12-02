@@ -2,7 +2,7 @@
 title: Bionik und Bionische Bewegungssysteme 
 #Bionics and Bionic Movement Systems
 semester: Sommersemester
-sws: 4 Vorlesung
+sws: 4 SWS Vorlesung
 description: Technische Systeme nah am Biologischen Vorbild entwickeln.
 # image:
 # link: 

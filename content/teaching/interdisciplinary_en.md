@@ -1,7 +1,7 @@
 ---
 title: Selected Interdisciplinary Topics
 semester: Summer Term
-sws: 4 Lecture
+sws: 4 Units Lecture
 description: Discussion of interdisciplinary topics such as robot design, robot psychology, or ethical, legal and social implications (ELSI).
 # image:
 # link: 
