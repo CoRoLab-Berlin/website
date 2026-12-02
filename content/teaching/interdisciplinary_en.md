@@ -5,7 +5,7 @@ sws: 4 Lecture
 description: Discussion of interdisciplinary topics such as robot design, robot psychology, or ethical, legal and social implications (ELSI).
 # image:
 # link: 
-order: 0,
+order: 0
 ---
 
 ## Learning Outcomes

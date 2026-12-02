@@ -6,7 +6,7 @@ sws: 4 Vorlesung
 description: Technische Systeme nah am Biologischen Vorbild entwickeln.
 # image:
 # link: 
-order: 0,
+order: 0
 ---
 
 ## Qualifikationsziele

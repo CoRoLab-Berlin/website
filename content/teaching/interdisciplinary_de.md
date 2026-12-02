@@ -6,7 +6,7 @@ sws: 4 Vorlesung
 description: Disskussion von interdisziplinären Themen, wie Roboter-Design, Roboter-Pychologie oder _Ethical, Legal and Social Implications (ELSI)_. 
 # image:
 # link: 
-order: 0,
+order: 0
 ---
 
 ## Qualifikationsziele

@@ -5,7 +5,7 @@ sws: 4 Lecture
 description: Develop technical systems close to biological models.
 # image:
 # link: 
-order: 0,
+order: 0
 ---
 
 ## Learning Outcomes

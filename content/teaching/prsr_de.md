@@ -6,7 +6,7 @@ sws: 2 Vorlesung + 2 Übung
 description: Pneaumatische System und weiche Roboterregelung
 # image:
 # link: 
-order: 0,
+order: 0
 ---
 
 ## Qualifikationsziele

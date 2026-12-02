@@ -6,7 +6,7 @@ sws: 3 Vorlesung + 1 Übung
 description: Grundlagen der mathematischen Beschreibung dynamischer Roboter Systeme
 # image:
 # link: 
-order: 0,
+order: 0
 ---
 
 ## Qualifikationsziele

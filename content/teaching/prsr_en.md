@@ -5,7 +5,7 @@ sws: 2 Lecture + 2 Exercise
 description: Pneumatic systems and soft robot control
 # image:
 # link: 
-order: 0,
+order: 0
 ---
 
 ## Learning Outcomes

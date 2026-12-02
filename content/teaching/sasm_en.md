@@ -5,7 +5,7 @@ sws: 3 Lecture + 1 Exercise
 description: Fundamentals of the mathematical description of dynamic robot systems
 # image:
 # link: 
-order: 0,
+order: 0
 ---
 
 ## Learning Outcomes
