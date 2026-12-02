@@ -33,7 +33,7 @@ export function Card({ title, description, image, href, external, meta, badge }:
     </>
   );
   const cls =
-    "group flex flex-col overflow-hidden rounded-xl border border-ink-800 bg-ink-900/60 transition hover:border-yellow-500/60 no-underline";
+    "group flex flex-col overflow-hidden rounded-xl border border-ink-800 bg-ink-900/60 transition hover:border-yellow-500/60";
   if (!href) return <div className={cls}>{inner}</div>;
   if (external)
     return (
