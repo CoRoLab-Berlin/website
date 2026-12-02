@@ -49,7 +49,6 @@ export function listPage(name: Name, cardRenderer?: CardRenderer) {
                     href={hasPage ? `/${lang}/${name}/${e.slug}/` : external ? e.data.link : undefined}
                     external={!!external}
                     objectPosition={e.data.objectPosition}
-                    objectFit={e.data.objectFit}
                   />
                 );
               })()
