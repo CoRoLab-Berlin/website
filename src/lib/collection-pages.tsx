@@ -7,7 +7,7 @@ import { NotTranslated, PageHeading } from "@/components/PageHeading";
 import { allSlugs, getCollection, getEntry, getSection, getSite, sortByOrder } from "@/lib/content";
 import { isLang, locales, type Lang } from "@/lib/i18n";
 
-type Name = "projects" | "hardware" | "work";
+type Name = "projects" | "hardware" | "work" | "teaching";
 
 export function listPage(name: Name) {
   return async function Page({ params }: { params: Promise<{ lang: string }> }) {
