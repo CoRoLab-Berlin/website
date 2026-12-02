@@ -90,3 +90,8 @@ body {
 .logo-light { display: none; }
 :root[data-theme="light"] .logo-dark { display: none; }
 :root[data-theme="light"] .logo-light { display: block; }
+
+a {
+  text-decoration: none;
+  color: var(--accent);
+}
