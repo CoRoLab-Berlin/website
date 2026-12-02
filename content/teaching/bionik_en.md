@@ -1,7 +1,7 @@
 ---
 title: Bionics and Bionic Movement Systems
 semester: Summer Term
-sws: 4 Lecture
+sws: 4 Units Lecture
 description: Develop technical systems close to biological models.
 # image:
 # link: 

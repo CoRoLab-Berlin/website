@@ -1,7 +1,7 @@
 ---
 title: Pneumatic and Soft Robotics
 semester: Summer Term
-sws: 2 Lecture + 2 Exercise
+sws: 2 Units Lecture + 2 Units Exercise
 description: Pneumatic systems and soft robot control
 # image:
 # link: 

@@ -1,7 +1,7 @@
 ---
 title: Humanoid Robotics
 semester: Winter Term
-sws: 2 Lectures + 2 Exercise
+sws: 2 Units Lectures + 2 Units Exercise
 description: Implementation of a stance controller for a humanoid robot
 # image:
 # link: 

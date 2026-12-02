@@ -2,7 +2,7 @@
 title: Ausgewählte interdisziplinäre Themen 
 # Selected Interdisciplinary Topics
 semester: Sommersemester
-sws: 4 Vorlesung
+sws: 4 SWS Vorlesung
 description: Disskussion von interdisziplinären Themen, wie Roboter-Design, Roboter-Pychologie oder _Ethical, Legal and Social Implications (ELSI)_. 
 # image:
 # link: 

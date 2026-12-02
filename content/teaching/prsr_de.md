@@ -2,7 +2,7 @@
 title: Pneumatische Robotik und Softrobotik
 #Pneumatic and Soft Robotics
 semester: Sommersemester
-sws: 2 Vorlesung + 2 Übung
+sws: 2 SWS Vorlesung + 2 SWS Übung
 description: Pneaumatische System und weiche Roboterregelung
 # image:
 # link: 
