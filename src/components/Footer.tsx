@@ -8,8 +8,8 @@ export function Footer({ lang, site }: { lang: Lang; site: Site }) {
     <footer className="mt-24 border-t border-ink-800">
       <div className="mx-auto flex max-w-6xl justify-center px-6 pt-10">
         {/* eslint-disable @next/next/no-img-element */}
-        <img src={asset("images/corolab_logo_clean.svg")} alt={site.siteName} className="logo-light h-24 w-auto" />
-        <img src={asset("images/corolab_logo_clean_on_dark.svg")} alt={site.siteName} className="logo-dark h-24 w-auto" />
+        <img src={asset("images/corolab_logo_with_text.svg")} alt={site.siteName} className="logo-light h-24 w-auto" />
+        <img src={asset("images/corolab_logo_with_text_on_dark.svg")} alt={site.siteName} className="logo-dark h-24 w-auto" />
         {/* eslint-enable @next/next/no-img-element */}
       </div>
       <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-6 py-8 text-sm text-ink-400 sm:flex-row">
