@@ -17,7 +17,7 @@ export function PageHeading({ title, intro }: { title: string; intro?: string })
 
 export function NotTranslated({ text }: { text: string }) {
   return (
-    <p className="mx-auto mt-4 max-w-3xl rounded border border-yellow-700 bg-yellow-700/10 px-3 py-2 text-center text-sm text-accent">
+    <p className="mx-auto mt-4 max-w-3xl rounded border border-accent bg-accent/10 px-3 py-2 text-center text-sm text-accent">
       {text}
     </p>
   );

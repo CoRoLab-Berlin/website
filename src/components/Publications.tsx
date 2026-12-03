@@ -13,7 +13,7 @@ export function Publications({
   const shown = active === "all" ? groups : groups.filter((g) => g.id === active);
   const btn = (on: boolean) =>
     `rounded-full px-4 py-1.5 text-sm font-medium transition ${
-      on ? "bg-yellow-500 text-on-accent" : "border border-ink-700 text-ink-100 hover:border-yellow-500"
+      on ? "bg-accent text-strong-alt" : "border border-accent text-strong hover:border-accent"
     }`;
   return (
     <div className="mx-auto mt-10 max-w-3xl">

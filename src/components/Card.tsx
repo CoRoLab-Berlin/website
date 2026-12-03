@@ -25,7 +25,7 @@ export function Card({ title, description, image, href, external, meta, badge, i
         {(meta || badge) && (
           <p className="flex flex-wrap items-center gap-2 text-sm text-accent">
             {meta}
-            {badge && <span className="rounded bg-yellow-500 px-2 py-0.5 text-xs font-semibold text-on-accent">{badge}</span>}
+            {badge && <span className="rounded bg-accent px-2 py-0.5 text-xs font-semibold text-strong-alt">{badge}</span>}
           </p>
         )}
         <h3 className="mt-1 text-lg font-semibold text-strong">{title}</h3>
@@ -34,7 +34,7 @@ export function Card({ title, description, image, href, external, meta, badge, i
     </>
   );
   const cls =
-    "group flex flex-col overflow-hidden rounded-xl border border-ink-800 bg-ink-900/60 transition hover:border-yellow-500/60";
+    "group flex flex-col overflow-hidden rounded-xl border border-ink-800 bg-ink-900/60 transition hover:border-accent/60";
   if (!href) return <div className={cls}>{inner}</div>;
   if (external)
     return (
