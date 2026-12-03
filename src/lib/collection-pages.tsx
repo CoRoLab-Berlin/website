@@ -102,7 +102,7 @@ export function detailPage(name: Name) {
               href={e.data.link}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-8 inline-block rounded-lg bg-accent px-5 py-2.5 font-semibold text-on-accent hover:bg-yellow-400"
+              className="mt-8 inline-block rounded-lg bg-accent px-5 py-2.5 font-semibold text-strong-alt hover:bg-yellow-400"
             >
               {site.ui.readMore} →
             </a>

@@ -26,7 +26,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
           <div className="mt-8 flex flex-wrap gap-3">
             <Link
               href={`/${lang}/projects/`}
-              className="rounded-lg bg-accent px-5 py-2.5 font-semibold text-on-accent hover:bg-yellow-400"
+              className="rounded-lg bg-accent px-5 py-2.5 font-semibold text-strong-alt hover:bg-yellow-400"
             >
               {site.nav.projects}
             </Link>
