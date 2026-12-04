@@ -135,7 +135,7 @@ nach Nachname. Eine neue Rolle musst du dort in die Liste eintragen, sonst steht
 **Publikationen** (`publications`): Eine Datei pro Kategorie (`journal_en.md`, `conference[_en.md` …) mit `title` und
 `order`. Der Text darunter ist eine nummerierte Liste:
 
-Diese files werden durch das Skript ./bibtex_to_markdown.ts autogeneriert basierend auf dem Inhalt vom [bibfile](.content/publications/publications.bib) file. Genauere Hinweise zum Hinzufügen findest Du im [_README](./content/publications/_README.md) des Ordners. Das Skript ist Teil des Bau Prozesses. Manuelle Änderungen werden also immer beim Bau Überschrieben.
+Diese files werden durch das Skript ./bibtex_to_markdown.ts autogeneriert basierend auf dem Inhalt vom [bibfile](.content/publications/_publications.bib) file. Genauere Hinweise zum Hinzufügen findest Du im [README](./content/publications/__README.md) des Ordners. Das Skript ist Teil des Bau Prozesses. Manuelle Änderungen werden also immer beim Bau Überschrieben.
 
 **Startseite** (`pages/home[_en|_de].md`): `title`, `heroTitle`, `heroSubtitle`, `heroImage`, `images` (Bildstreifen),
 `logos` (Partnerlogos). Der Text darunter ist der Begrüßungstext.

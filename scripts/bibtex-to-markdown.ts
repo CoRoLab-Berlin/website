@@ -6,7 +6,7 @@ import '@citation-js/plugin-csl'
 
 const { Cite } = core as any
 
-const BIB_PATH = './content/publications/publications.bib'
+const BIB_PATH = './content/publications/_publications.bib'
 const OUT_DIR = './content/publications'
 
 type Section = { title: string; types: string[] }

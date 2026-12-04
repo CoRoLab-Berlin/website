@@ -45,10 +45,14 @@ for (const subdir of subdirs) {
       errors.push(`content/${subdir}/${f}: subdirectories not allowed`);
       continue;
     }
-    const match = f.match(/^(.+)_([a-z]{2})\.md$/);
-    if (match) {
-      files.push({ rel: path.join(subdir, match[1]), lang: match[2] });
-    } else if (f.endsWith(".md")) {
+    const match = f.match(/^(.+)(_([a-z]{2})\.md|\.bib)$/);
+    if (f.startsWith("__") || f == "publications.bib") { // whitelist files with __ and publications.bib
+      continue;
+    }
+    else if (match) {
+      files.push({ rel: path.join(subdir, match[1]), lang: match[3] });
+    }
+    else if (f.endsWith(".md")) {
       errors.push(`content/${subdir}/${f}: file must have _en or _de suffix`);
     } else {
       errors.push(`content/${subdir}/${f}: only .md files allowed`);
@@ -100,8 +104,10 @@ for (const rel of rels) {
   }
 }
 
+const mdFiles = files.filter(f => f.lang);
+
 const publicDir = path.join(process.cwd(), "public");
-for (const { rel, lang } of files) {
+for (const { rel, lang } of mdFiles) {
   const filePath = path.join(CONTENT_DIR, `${rel}_${lang}.md`);
   const fm = matter(fs.readFileSync(filePath, "utf8"));
   const refs: string[] = [];
