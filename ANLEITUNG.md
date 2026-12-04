@@ -7,7 +7,7 @@ GitHub-Account mit Zugriff auf das Repository `CoRoLab-Berlin/website`.
 
 ## 1. Das Wichtigste in 30 Sekunden
 
-1. Alle Texte liegen im Ordner **`content`**. Darin gibt es `en` (Englisch) und `de` (Deutsch).
+1. Alle Texte liegen im Ordner **`content`**. Zu jeder Seite bzw. Section gibt es mindestens ein `*_en[_en|_de].md` oder ein `*_de[_en|_de].md` file.
 2. Datei öffnen → **Stift-Symbol ✏️** (Edit) → ändern → **Commit changes** (grüner Button).
 3. Nach ca. 2 Minuten ist die Änderung live. Fehler? Dann bleibt die alte Seite online (siehe Abschnitt 9).
 
@@ -20,17 +20,17 @@ GitHub-Account mit Zugriff auf das Repository `CoRoLab-Berlin/website`.
 
 | Was willst du ändern? | Datei / Ordner |
 |---|---|
-| Menü-Beschriftungen, Footer, feste Texte | `content/<sprache>/site.md` |
-| Startseite (Titel, Foto, Text, Bildstreifen, Partnerlogos) | `content/<sprache>/pages/home.md` |
-| Kontakt-Seite | `content/<sprache>/pages/contact.md` |
-| Impressum / Disclaimer | `content/<sprache>/pages/disclaimer.md` |
-| **Projekte** (eine Datei pro Projekt) | `content/<sprache>/projects/` |
-| **Hardware** (eine Datei pro Roboter) | `content/<sprache>/hardware/` |
-| **Forschung** (Themen) | `content/<sprache>/work/` |
-| **Team** (eine Datei pro Person) | `content/<sprache>/team/` |
-| **Lehre** (eine Datei pro Modul) | `content/<sprache>/teaching/` |
-| **Publikationen** (eine Datei pro Kategorie) | `content/<sprache>/publications/` |
-| Überschrift + Einleitung einer Rubrik | `content/<sprache>/<rubrik>/_index.md` |
+| Menü-Beschriftungen, Footer, feste Texte | `content/site[_en|_de].md` |
+| Startseite (Titel, Foto, Text, Bildstreifen, Partnerlogos) | `content/pages/home[_en|_de].md` |
+| Kontakt-Seite | `content/pages/contact[_en|_de].md` |
+| Impressum / Disclaimer | `content/pages/disclaimer[_en|_de].md` |
+| **Projekte** (eine Datei pro Projekt) | `content/projects/` |
+| **Hardware** (eine Datei pro Roboter) | `content/hardware/` |
+| **Forschung** (Themen) | `content/work/` |
+| **Team** (eine Datei pro Person) | `content/team/` |
+| **Lehre** (eine Datei pro Modul) | `content/teaching/` |
+| **Publikationen** (eine Datei pro Kategorie) | `content/publications/` |
+| Überschrift + Einleitung einer Rubrik | `content/<rubrik>/_index[_en|_de].md` |
 | Bilder, PDFs | `public/images/…`, `public/pdfs/…` |
 
 `<sprache>` ist `en` oder `de`.
@@ -89,7 +89,7 @@ Im GitHub-Editor gibt es oben den Reiter **Preview** – damit siehst du vor dem
 
 1. Gehe in den passenden Ordner, z. B. `content/en/projects`.
 2. **Add file → Create new file**.
-3. Dateiname: nur Kleinbuchstaben, Zahlen und Bindestriche, Endung `.md`, z. B. `mein-projekt.md`.
+3. Dateiname: nur Kleinbuchstaben, Zahlen und Bindestriche, Endung `[_en|_de].md`, z. B. `mein-projekt[_en|_de].md`.
    Der Dateiname wird Teil der Adresse (`…/projects/mein-projekt/`).
 4. Kopiere die passende Vorlage aus dem Ordner [`templates`](templates) hinein und fülle sie aus.
 5. **Commit changes**.
@@ -127,21 +127,17 @@ Gibt es keinen Text darunter, aber einen `link`, führt die Karte direkt auf die
 | `extern` | nein | Hochschule bei externen Personen, erscheint in Klammern hinter dem Namen (z. B. `HTW`) |
 | `scholar`, `website`, `email` | nein | Links, erscheinen unter dem Namen |
 
-Sortierung: zuerst nach Rolle (Reihenfolge steht in `content/<sprache>/team/_index.md` unter `roles:`), dann
+Sortierung: zuerst nach Rolle (Reihenfolge steht in `content/team/_index[_en|_de].md` unter `roles:`), dann
 nach Nachname. Eine neue Rolle musst du dort in die Liste eintragen, sonst steht sie am Ende.
 
 **Lehre** (`teaching`): `title` (Modulname), `semester`, `sws`, `description`, `image`, `link` (Modulhandbuch).
 
-**Publikationen** (`publications`): Eine Datei pro Kategorie (`journal.md`, `conference.md` …) mit `title` und
+**Publikationen** (`publications`): Eine Datei pro Kategorie (`journal_en.md`, `conference[_en.md` …) mit `title` und
 `order`. Der Text darunter ist eine nummerierte Liste:
 
-```
-1. **Nachname A., Nachname B.** (2024): Titel des Papers. In _Zeitschrift_, 12(3), S. 1–10. [DOI](https://doi.org/…)
-```
+Diese files werden durch das Skript ./bibtex_to_markdown.ts autogeneriert basierend auf dem Inhalt vom [bibfile](.content/publications/publications.bib) file. Genauere Hinweise zum Hinzufügen findest Du im [_README](./content/publications/_README.md) des Ordners. Das Skript ist Teil des Bau Prozesses. Manuelle Änderungen werden also immer beim Bau Überschrieben.
 
-Eine neue Kategorie = eine neue Datei in `publications/`; sie bekommt automatisch einen Filter-Button.
-
-**Startseite** (`pages/home.md`): `title`, `heroTitle`, `heroSubtitle`, `heroImage`, `images` (Bildstreifen),
+**Startseite** (`pages/home[_en|_de].md`): `title`, `heroTitle`, `heroSubtitle`, `heroImage`, `images` (Bildstreifen),
 `logos` (Partnerlogos). Der Text darunter ist der Begrüßungstext.
 
 ---
@@ -181,7 +177,7 @@ Steht der Link mitten in einem Satz oder in einer Liste, bleibt er ein normaler 
 
 ## 8. Deutsch und Englisch
 
-* Beide Sprachen haben **gleich benannte Dateien**: `content/en/projects/epi.md` ↔ `content/de/projects/epi.md`.
+* Beide Sprachen haben **gleich benannte Dateien**: `content/en/projects/epi[_en|_de].md` ↔ `content/de/projects/epi[_en|_de].md`.
 * Gibt es die deutsche Datei noch nicht, zeigt die Seite den **englischen Text** mit einem kleinen Hinweis –
   es verschwindet also nie etwas.
 * Übersetzen: englische Datei öffnen, Inhalt kopieren, in `content/de/…` eine Datei mit gleichem Namen anlegen,
@@ -194,7 +190,7 @@ Steht der Link mitten in einem Satz oder in einer Liste, bleibt er ein normaler 
 
 * **Löschen:** Datei öffnen → Papierkorb-Symbol (oben rechts) → Commit. (Auch in der anderen Sprache löschen!)
 * **Nur verstecken:** Es gibt kein „Entwurf"-Feld. Am einfachsten die Datei umbenennen, so dass sie mit `_` beginnt
-  (z. B. `_altes-projekt.md`) – dann wird sie nicht angezeigt.
+  (z. B. `_altes-projekt[_en|_de].md`) – dann wird sie nicht angezeigt.
 
 ---
 
@@ -206,7 +202,7 @@ Nach jedem Commit prüft GitHub automatisch die Datei und baut die Seite neu (Re
 * **Rotes Kreuz:** Es gibt einen Fehler. Klicke auf den Eintrag → **build** → im Protokoll steht in normaler Sprache, z. B.
 
   ```
-  Content error in content/en/projects/epi.md
+  Content error in content/en/projects/epi[_en|_de].md
     - field "timespan": Invalid input: expected string, received number
   ```
 
@@ -223,7 +219,7 @@ Doppelpunkt im Titel ohne Anführungszeichen, Tab statt Leerzeichen.
 ## 11. Vorschau vor dem Veröffentlichen (optional)
 
 Wer wirklich sehen möchte, wie es aussieht, bevor es live geht, kann auf dem eigenen Rechner testen
-(Node.js 20+ nötig):
+(Node.js 22 nötig):
 
 ```bash
 git clone https://github.com/CoRoLab-Berlin/website.git
@@ -242,6 +238,6 @@ Dann im Browser `http://localhost:3000/en/` öffnen. Jede Änderung an einer Dat
 * Next.js (App Router, statischer Export) + React + Tailwind 4. Seiten in `src/app/[lang]/…`, Komponenten in
   `src/components`, Content-Loader in `src/lib/content.ts`.
 * Erlaubte Felder: `src/lib/schemas.ts` (zod). Neues Feld = dort ergänzen.
-* Farben/Dark-/Light-Theme: `src/app/globals.css` (Tokens `--ink-*`, `--accent`, `--strong`).
+* Farben/Dark-/Light-Theme: `src/app/globals.css` (Tokens `--ink-*`, `--accent`, `--strong`, `--strong-alt`).
 * Deploy: GitHub Action `.github/workflows/deploy.yml`, Base-Path `/website`.
   In den Repo-Einstellungen unter *Pages* muss die Quelle **GitHub Actions** sein.

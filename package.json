@@ -2,19 +2,23 @@
   "name": "corolab-website",
   "private": true,
   "type": "module",
-  "browserslist": [ 
+  "browserslist": [
     "chrome >= 111",
     "edge >= 111",
     "firefox >= 128",
     "safari >= 16.4"
   ],
   "scripts": {
+    "bib:parse": "tsx scripts/bibtex-to-markdown.ts",
     "dev": "next dev",
-    "build": "npm run content:check && next build",
+    "build": "npm run bib:parse && npm run content:check && next build",
     "content:check": "tsx scripts/check-content.ts",
     "start": "npx serve out"
   },
   "dependencies": {
+    "@citation-js/core": "^0.9.0",
+    "@citation-js/plugin-bibtex": "^0.9.0",
+    "@citation-js/plugin-csl": "^0.9.0",
     "gray-matter": "^4.0.3",
     "next": "^16.4.6",
     "react": "^19.3.1",
