@@ -1,8 +1,22 @@
 ---
 title: Digit
+status: Active
 order: 1
 image: images/hardware/digit.jpg
 ---
-[Digit](https://agilityrobotics.com/) is used for tasks in the research field of dynamic walking. Below you see a first video in 2022:
+**Digit** is a bipedal humanoid robot by [Agility Robotics](https://agilityrobotics.com/). It arrived in our lab in 2022. We use it for research on human-robot interaction, reinforcement learning and gait control, e.g. model predictive control (MPC).
 
-https://www.youtube.com/watch?v=kOrlvlAj7i4
+**Technical Specification:**
+- 20 actuated DoF
+  - 12-DoF legs: 6-DoF for each leg (hip roll, yaw and pitch, knee, two toe motors), plus 2 passive spring joints per leg
+  - 8-DoF arms: 4-DoF for each arm
+- Electric actuation with compliant legs
+- Payload: up to 18 kg
+- Compute: two multi-core computers in the torso, plus a bay for an additional user computer
+
+**Sensors:** LiDAR, four Intel RealSense depth cameras, IMU
+
+**Videos:**
+
+[First video in our lab, 2022](https://www.youtube.com/watch?v=kOrlvlAj7i4)
+[Digit in our lab](https://www.youtube.com/watch?v=ibNH0DE7YrU)

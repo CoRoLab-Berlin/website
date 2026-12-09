@@ -1,9 +1,4 @@
 ---
-title: Available hardware in our lab
-description: >
-  The CoRoLab offers a wide range of robotic systems for research in the fields
-  of Bionik, pneumatic control strategies, dynamic walking, and human-robot
-  interaction. Below is an overview of the most important robotic systems in our
-  lab (newest first).
+title: Current and former robots in our lab
+description: Humanoid, legged and fluidic-muscle robots, plus systems for human-robot interaction.
 ---
-

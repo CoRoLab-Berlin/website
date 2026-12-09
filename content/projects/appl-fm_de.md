@@ -34,4 +34,4 @@ Klassische KI-Systeme erfordern für jede neue Aufgabe umfangreiche, manuell ann
 
 ## Weiterführende Informationen
 
-* **Projektportal:** [https://foundationmodels.bht-berlin.de](https://foundationmodels.bht-berlin.de)
+* **Projektseite:** [https://foundationmodels.bht-berlin.de](https://foundationmodels.bht-berlin.de)

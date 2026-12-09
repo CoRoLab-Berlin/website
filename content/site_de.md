@@ -19,4 +19,8 @@ ui:
   language: Sprache
   all: Alle
   empty: Hier gibt es noch keine Einträge – bald mehr.
+  hardwareStatus:
+    Active: Aktiv
+    Retired: Ausstellungsstück
+    Archived: Archiviert
 ---

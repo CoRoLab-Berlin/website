@@ -19,5 +19,9 @@ ui:
   language: Language
   all: All
   empty: Nothing here yet – check back soon.
+  hardwareStatus:
+    Active: Active
+    Retired: Retired
+    Archived: Archived
 ---
 Menu labels and fixed texts used across the site (English). Only the part between the --- lines is used.

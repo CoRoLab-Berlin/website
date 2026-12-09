@@ -110,8 +110,43 @@ Auf Deutsch dasselbe in `content/de/…` mit **demselben Dateinamen**.
 | `link` | nein | externer Link (Button „Read more" auf der Detailseite) |
 | `order` | nein | feste Reihenfolge (kleine Zahl = weiter oben) |
 
-**Hardware** (`hardware`): `title`, `description`, `image`, `order`.
-Ist der Text unter den `---` leer, ist die Karte nicht klickbar (keine Detailseite).
+**Hardware** (`hardware`): `title`, `status`, `image`, `imagePosition`, `order`, `description`.
+
+* Die Übersicht zeigt eine Kachel pro Roboter. Ein Klick öffnet die Detailseite: Bild links, daneben der Text
+  unter den `---`, Videos und weitere Bilder als kleine Galerie darunter.
+* `status`: `Active`, `Retired` oder `Archived` (genau so geschrieben, auch in deutschen Dateien) – oder weglassen.
+  Er erscheint als Abzeichen auf Kachel und Detailseite. Die angezeigten Wörter (z. B. „Aktiv“) stehen in
+  `content/site_<sprache>.md` unter `ui: hardwareStatus:`.
+* Reihenfolge der Kacheln: erst `Active`, dann `Retired`, dann `Archived`, dann ohne Status; innerhalb davon nach
+  `order` (kleine Zahl = weiter vorne).
+* Der Kacheltext ist automatisch der erste Absatz des Textes. Nur wenn die Kachel etwas anderes zeigen soll, ein
+  kurzes `description:` setzen (es erscheint nicht auf der Detailseite).
+* `imagePosition: top|center|bottom` bestimmt, welcher Teil des Bildes beim Zuschneiden sichtbar bleibt.
+
+Jeder Roboter folgt derselben Vorlage (Labels auf Englisch, wie auf der Seite):
+
+```markdown
+**NAME** is a … robot by [HERSTELLER](https://…). It arrived in our lab in JAHR and is used for research on THEMA.
+
+**Technical Specification:**
+- 22 DoF
+  - 12-DoF legs: 6-DoF for each leg
+  - 8-DoF arms: 4-DoF for each arm
+- Height: … · Weight: … · Payload: …
+
+**Sensors:** Kamera, IMU, …
+
+**Links:** [Hersteller](https://…) · [PDF info](https://…)
+
+**Videos:**
+
+[Bildunterschrift](https://www.youtube.com/watch?v=…)
+[Bildunterschrift](https://www.youtube.com/watch?v=…)
+```
+
+Videos und weitere Bilder (`![Text](images/…)`, je eines pro Zeile) erscheinen als kleine Galerie mit bis zu
+drei Spalten. Ein Video bekommt eine Bildunterschrift, wenn der Link als `[Text](YouTube-Link)` geschrieben ist;
+ein nackter YouTube-Link zeigt das Video ohne Unterschrift.
 
 **Forschung** (`work`): `title`, `description`, `image`, `link`, `order`.
 Gibt es keinen Text darunter, aber einen `link`, führt die Karte direkt auf diese externe Seite.

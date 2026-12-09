@@ -33,4 +33,4 @@ While pre-trained language, vision, and multimodal models offer strong general-p
 * **Industry & SMEs:** Practical AI tools tailored to domain-specific workflows.
 
 ## Additional Information
-* **Projektportal:** [https://foundationmodels.bht-berlin.de](https://foundationmodels.bht-berlin.de)
+* **Projektpage:** [https://foundationmodels.bht-berlin.de](https://foundationmodels.bht-berlin.de)

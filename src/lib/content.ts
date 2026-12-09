@@ -109,6 +109,21 @@ export function sortByOrder<T extends { data: WithOrder; slug: string }>(list: T
   return [...list].sort(byOrder);
 }
 
+/** First text paragraph of a markdown body as plain text (tile text, page description). */
+export function excerpt(body: string): string | undefined {
+  const para = body
+    .split(/\n\s*\n/)
+    .map((p) => p.trim())
+    .find((p) => p && !/^(#|[-*+] |\d+\. |!\[|\||>|<|\[[^\]]*\]\(https?:\/\/(www\.)?(youtube\.com|youtu\.be))/.test(p));
+  if (!para) return undefined;
+  return para
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, "") // images
+    .replace(/\[([^\]]*)\]\([^)]*\)/g, "$1") // links → their text
+    .replace(/(\*\*|__|\*|`)/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
 /** Team: grouped by role (order from team/_index.md), then by surname. */
 export function getTeamGroups(lang: Lang) {
   const members = getCollection("team", lang);

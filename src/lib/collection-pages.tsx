@@ -7,7 +7,7 @@ import { NotTranslated, PageHeading } from "@/components/PageHeading";
 import { allSlugs, getCollection, getEntry, getSection, getSite, sortByOrder } from "@/lib/content";
 import { isLang, locales, type Lang } from "@/lib/i18n";
 
-type Name = "projects" | "hardware" | "work" | "teaching";
+type Name = "projects" | "work" | "teaching";
 
 type CardRenderer = (entry: any, lang: string) => React.ReactNode;
 
@@ -92,7 +92,12 @@ export function detailPage(name: Name) {
           {images.length > 0 && (
             <div className="mt-8 grid gap-3 sm:grid-cols-2">
               {images.map((src) => (
-                <Img key={src} src={src} className="w-full rounded-lg object-cover" />
+                // several images: same frame for all, so photos of different shapes line up without gaps
+                <Img
+                  key={src}
+                  src={src}
+                  className={`w-full rounded-lg object-cover ${images.length > 1 ? "aspect-[3/2]" : ""}`}
+                />
               ))}
             </div>
           )}

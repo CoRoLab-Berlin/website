@@ -26,9 +26,12 @@ export const project = z.object({
   order: z.number().optional(),
 });
 
+export const hardwareStatus = ["Active", "Retired", "Archived"] as const;
+
 export const hardware = z.object({
   title: text,
-  description: text.optional(),
+  description: text.optional(), // tile text; default: first paragraph of the body
+  status: z.enum(hardwareStatus).optional(),
   image: img,
   imagePosition: text.optional(),
   order: z.number().optional(),
@@ -109,6 +112,8 @@ export const site = z.object({
     language: text,
     all: text,
     empty: text,
+    /** badge labels for the hardware status */
+    hardwareStatus: z.object({ Active: text, Retired: text, Archived: text }).optional(),
   }),
 });
 
