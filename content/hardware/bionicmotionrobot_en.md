@@ -3,6 +3,12 @@ title: BionicMotionRobot
 status: Retired
 order: 5
 image: images/hardware/bionicMotionRobot.jpg
+
+partners:
+  - name: Festo
+    logo: images/partners/festo_logo.svg
+    url: https://www.festo.com
+
 ---
 **BionicMotionRobot** (2018) is a pneumatic lightweight robot funded by Festo AG. It is used for tasks focusing on pneumatic control and safe human-robot interaction. It was developed in collaboration with Prof. Dieter Mankau, the design office [ebert zobel industrial design](http://www.ebertzobel.de/) and the working group of Prof. Dr.-Ing. Ivo W. Boblan.
 
