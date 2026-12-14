@@ -13,18 +13,18 @@ order: 0
 
 Die Studierenden:
 
-- Kennen die Grundlagen pneumatischer und softer (Roboter-)Systeme und können einfache Systeme berechnen
-- Können für fluidische Muskeln (inkl. Muskelpaar) analytische Modelle bilden, simulieren, analysieren und bewerten
-- Kennen geeignete Muskelregler und können diese gegeneinander nach Güte und Anwendungsfall bewerten
-- Können starre und weiche Robotersysteme bewerten und Anwendungsszenarien zuordnen
+- Kennen die grundlegenden thermodynamischen und strömungsmechanischen Zusammenhänge pneumatischer Systeme
+- Kennen die wesentlichen Komponenten pneumatischer Systeme und deren Einsatz in der Robotik
+- Können Druckregelungen auslegen, implementieren und anwendungsspezifisch anpassen
+- Können pneumatische Muskeln modellieren und deren inhärente Nachgiebigkeit sowie deren Einfluss auf das Systemverhalten beurteilen
+- Können Kaskadenregelungen zur Bewegungsregelung pneumatischer Systeme mit mehreren Eingangsgrößen und einer Ausgangsgröße (MISO-Systeme) entwerfen und implementieren
 
 ## Inhalte
 
 Die Inhalte von SU und Ü werden stark verzahnt:
 
-- Grundlagen pneumatischer und softer (Roboter-)Systeme
-- Beispiele pneumatischer Roboter
-- Einführung in die Strömungslehre und Pneumatik
-- Modellbildung und Simulation fluidischer Muskeln und Muskelpaare
-- Muskelregelungen, Analyse und Auswertung
-- Starre und weiche Robotersysteme sowie Anwendungsszenarien
+- Grundlagen der Thermodynamik und Pneumatik im Kontext der Robotik
+- Modellbildung und simulationsgestützte Untersuchung pneumatischer Regelstrecken für allgemeine pneumatische Aktuatoren
+- Modellbildung pneumatischer Muskeln und antagonistisch angeordneter Muskelpaare
+- Entwurf und Implementierung einer modellbasierten Druckregelung an einem pneumatischen Roboterarm mit einem Freiheitsgrad und zwei antagonistisch angeordneten Muskeln
+- Entwurf, Implementierung und vergleichende Bewertung verschiedener Ansätze zur Positionsregelung des pneumatischen Roboterarms
