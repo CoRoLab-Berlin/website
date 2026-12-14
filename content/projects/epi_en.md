@@ -8,6 +8,13 @@ status: Completed
 images:
   - >-
     https://www.ifaf-berlin.de/media/resized/EPI_Gruppenfoto_DSC175841-HTW-Berlin_Alexander-Rentsch_1280x853-1432x800-c-center.jpg
+partners:
+  - name: DGUV
+    logo: images/partners/dguv_logo.svg
+    url: https://www.dguv.de/ifa/index.jsp
+  - name: Karl_Stahl
+    logo: images/partners/carl_stahl_logo.svg
+    url: https://www.carlstahl.com/de/de
 ---
 The [IFAF](https://www.ifaf-berlin.de/) funded project "[Exoskelette nach dem Prinzip elastischer Insektenlokomotion](https://www.ifaf-berlin.de/projekte/epi/)" (EPI) is a joint project of:
 

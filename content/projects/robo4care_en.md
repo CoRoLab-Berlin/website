@@ -8,6 +8,10 @@ status: Active
 images:
   - >-
     https://www.ifaf-berlin.de/media/resized/shutterstock_2069234372_erweitert-1440x450-c-center.jpg
+partners:
+  - name: JSD
+    logo: images/partners/johannesstift_diakonie_logo.svg
+    url: https://www.johannesstift-diakonie.de/
 ---
 The [IFAF funded project "Robotics for Care Enhancement" (Robo4Care)](https://www.ifaf-berlin.de/projekte/robo4care/) is a joint project of:
 
