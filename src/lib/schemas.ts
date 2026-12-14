@@ -30,11 +30,19 @@ export const hardwareStatus = ["Active", "Retired", "Archived"] as const;
 
 export const hardware = z.object({
   title: text,
-  description: text.optional(), // tile text; default: first paragraph of the body
+  description: text.optional(),
   status: z.enum(hardwareStatus).optional(),
   image: img,
   imagePosition: text.optional(),
   order: z.number().optional(),
+
+  partners: z.array(
+    z.object({
+      name: text,
+      logo: text,
+      url: text.optional(),
+    })
+  ).optional(),
 });
 
 export const work = z.object({
