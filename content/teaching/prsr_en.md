@@ -12,18 +12,18 @@ order: 0
 
 Students:
 
-- Know the fundamentals of pneumatic and soft (robot) systems and can calculate simple systems
-- Can form, simulate, analyze, and evaluate analytical models for fluidic muscles (including muscle pairs)
-- Know suitable muscle controllers and can evaluate them against each other based on quality and application case
-- Can evaluate rigid and soft robot systems and assign application scenarios
+- Understand the fundamental thermodynamic and fluid mechanical principles of pneumatic systems
+- Know the essential components of pneumatic systems and their application in robotics
+- Are able to design, implement, and adapt pressure control systems to specific applications
+- Are able to model pneumatic muscles and assess their inherent compliance and its influence on system behavior
+- Are able to design and implement cascade control architectures for motion control of pneumatic multiple-input single-output (MISO) systems
 
 ## Content
 
 The content of lecture and exercise is strongly interwoven:
 
-- Fundamentals of pneumatic and soft (robot) systems
-- Examples of pneumatic robots
-- Introduction to fluid mechanics and pneumatics
-- Modeling and simulation of fluidic muscles and muscle pairs
-- Muscle controls, analysis, and evaluation
-- Rigid and soft robot systems as well as application scenarios
+- Fundamentals of thermodynamics and pneumatics in the context of robotics
+- Modeling and simulation-based analysis of pneumatic plants for general pneumatic actuators
+- Modeling of pneumatic muscles and antagonistic muscle pairs
+- Design and implementation of model-based pressure control for a pneumatic robotic arm with one degree of freedom and two antagonistically arranged muscles
+- Design, implementation, and comparative evaluation of different position control approaches for the pneumatic robotic arm
