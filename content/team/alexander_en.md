@@ -1,7 +1,7 @@
 ---
 name: Alexander Pawluchin
 role: Research Assistant (PhD)
-description: Analytical and data-driven modeling and control of pneumatic robot systems.
-image: images/team/image.png
+description: Works on model-based and data-driven learning methods in the field of pneumatics and soft robotics.
+image: images/team/alex_bw.jpg
 ---
 
