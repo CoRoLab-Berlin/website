@@ -7,12 +7,18 @@ import { z } from "zod";
  */
 const text = z.string().trim();
 const img = z.string().trim().optional();
+const partner = z.object({
+  name: text,
+  logo: text,
+  url: text.optional(),
+});
 
 export const section = z.object({
   title: text,
   description: text.optional(),
   /** team only: display order of the role groups */
   roles: z.array(text).optional(),
+  roleLabels: z.record(z.string(), text).optional(),
 });
 
 export const project = z.object({
@@ -21,6 +27,7 @@ export const project = z.object({
   timespan: text.optional(), // e.g. "2019 - 2021"
   status: text.optional(), // e.g. "Active", "Completed"
   images: z.array(text).optional(),
+  partners: z.array(partner).optional(),
   imagePosition: text.optional(),
   link: text.optional(),
   order: z.number().optional(),
@@ -36,13 +43,7 @@ export const hardware = z.object({
   imagePosition: text.optional(),
   order: z.number().optional(),
 
-  partners: z.array(
-    z.object({
-      name: text,
-      logo: text,
-      url: text.optional(),
-    })
-  ).optional(),
+  partners: z.array(partner).optional(),
 });
 
 export const work = z.object({
@@ -122,6 +123,7 @@ export const site = z.object({
     empty: text,
     /** badge labels for the hardware status */
     hardwareStatus: z.object({ Active: text, Retired: text, Archived: text }).optional(),
+    projectStatus: z.record(z.string(), text).optional(),
   }),
 });
 
@@ -136,6 +138,7 @@ export const collections = {
 
 export type CollectionName = keyof typeof collections;
 export type Project = z.infer<typeof project>;
+export type Partner = z.infer<typeof partner>;
 export type Hardware = z.infer<typeof hardware>;
 export type Work = z.infer<typeof work>;
 export type Team = z.infer<typeof team>;

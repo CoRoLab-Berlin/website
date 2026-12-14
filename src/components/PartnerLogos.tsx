@@ -1,36 +1,40 @@
 
 import { Img } from "./Img";
-import type { Hardware } from "@/lib/schemas";
-
-export type Partner = NonNullable<Hardware["partners"]>[number];
+import type { Partner } from "@/lib/schemas";
 
 type Props = {
   partners?: Partner[];
   large?: boolean;
   clickable?: boolean;
+  compact?: boolean;
+  overlay?: boolean;
 };
 
 export function PartnerLogos({
   partners,
   large = false,
   clickable = false,
+  compact = false,
+  overlay = true,
 }: Props) {
   if (!partners?.length) return null;
 
   return (
     <div
-      className="absolute bottom-2 right-2 z-10 flex max-w-[calc(100%-1rem)] flex-wrap items-center justify-end gap-3 rounded-md bg-white/90 px-3 py-2 shadow-sm"
+      className={`flex max-w-[calc(100%-1rem)] flex-wrap items-center justify-end gap-3 rounded-md bg-white/90 px-3 py-2 shadow-sm ${
+        overlay ? "absolute bottom-2 right-2 z-10" : "w-fit"
+      }`}
     >
       {partners.map((partner, index) => {
         const logo = (
           <Img
             src={partner.logo}
             alt={partner.name}
-            className={
+            className={`w-auto object-contain ${
               large
-                ? "h-8 w-auto max-w-[120px] object-contain"
-                : "h-6 w-auto max-w-[90px] object-contain"
-            }
+                ? (compact ? "h-[1.6rem] max-w-[96px]" : "h-8 max-w-[120px]")
+                : (compact ? "h-[1.2rem] max-w-[72px]" : "h-6 max-w-[90px]")
+            }`}
           />
         );
 

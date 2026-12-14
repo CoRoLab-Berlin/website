@@ -1,7 +1,8 @@
 
 import Link from "next/link";
 import { Img } from "./Img";
-import { PartnerLogos, type Partner } from "./PartnerLogos";
+import { PartnerLogos } from "./PartnerLogos";
+import type { Partner } from "@/lib/schemas";
 
 // Literal class names so Tailwind generates them (no `object-${x}`).
 export const objectPosition: Record<string, string> = {
@@ -29,6 +30,7 @@ type Props = {
   badgeTone?: BadgeTone;
   imagePosition?: string;
   partners?: Partner[];
+  compactPartners?: boolean;
 };
 
 export function Badge({
@@ -57,6 +59,7 @@ export function Card({
   badgeTone,
   imagePosition = "center",
   partners,
+  compactPartners,
 }: Props) {
   const inner = (
     <>
@@ -68,7 +71,7 @@ export function Card({
             className={`h-full w-full object-cover ${objectPosition[imagePosition] ?? "object-center"} transition duration-300 group-hover:scale-105`}
           />
 
-          <PartnerLogos partners={partners} />
+          <PartnerLogos partners={partners} compact={compactPartners} />
         </div>
       )}
 
@@ -89,6 +92,11 @@ export function Card({
             {description}
           </p>
         )}
+        {!image && compactPartners && partners?.length ? (
+          <div className="mt-3 flex justify-end">
+            <PartnerLogos partners={partners} compact overlay={false} />
+          </div>
+        ) : null}
       </div>
     </>
   );

@@ -5,7 +5,7 @@ description: >-
   Evaluation und zuverlässige Integration von Foundation Models in
   praxisnahe Anwendungen.
 timespan: 2024 - 2029
-status: "Laufend"
+status: Active
 images:
   - >-
     https://www.bht-berlin.de/fileadmin/oe/pressestelle/bild/news/aktuelles_2023/2023-12-07_Forschungsimpulse.png

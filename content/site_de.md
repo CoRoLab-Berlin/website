@@ -19,6 +19,9 @@ ui:
   language: Sprache
   all: Alle
   empty: Hier gibt es noch keine Einträge – bald mehr.
+  projectStatus:
+    Active: Laufend
+    Completed: Abgeschlossen
   hardwareStatus:
     Active: Aktiv
     Retired: Ausstellungsstück

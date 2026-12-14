@@ -4,12 +4,19 @@ import { Card, CardGrid } from "@/components/Card";
 import { Img } from "@/components/Img";
 import { Markdown } from "@/components/Markdown";
 import { NotTranslated, PageHeading } from "@/components/PageHeading";
+import { PartnerLogos } from "@/components/PartnerLogos";
 import { allSlugs, getCollection, getEntry, getSection, getSite, sortByOrder } from "@/lib/content";
 import { isLang, locales, type Lang } from "@/lib/i18n";
+import type { Site } from "@/lib/schemas";
 
 type Name = "projects" | "work" | "teaching";
 
 type CardRenderer = (entry: any, lang: string) => React.ReactNode;
+
+function statusLabel(name: Name, site: Site, status?: string) {
+  if (name !== "projects" || !status) return status;
+  return site.ui.projectStatus?.[status] ?? status;
+}
 
 export function listPage(name: Name, cardRenderer?: CardRenderer) {
   return async function Page({ params }: { params: Promise<{ lang: string }> }) {
@@ -45,10 +52,12 @@ export function listPage(name: Name, cardRenderer?: CardRenderer) {
                     description={e.data.description}
                     image={e.data.image ?? e.data.images?.[0]}
                     meta={e.data.timespan}
-                    badge={e.data.status}
+                    badge={statusLabel(name, site, e.data.status)}
                     href={hasPage ? `/${lang}/${name}/${e.slug}/` : external ? e.data.link : undefined}
                     external={!!external}
                     imagePosition={e.data.imagePosition}
+                    partners={e.data.partners}
+                    compactPartners={name === "projects"}
                   />
                 );
               })()
@@ -77,6 +86,7 @@ export function detailPage(name: Name) {
       const e: any = getEntry(name, lang, slug);
       if (!e) notFound();
       const site = getSite(lang);
+      const status = statusLabel(name, site, e.data.status);
       const images: string[] = e.data.images ?? (e.data.image ? [e.data.image] : []);
       return (
         <article className="mx-auto max-w-3xl">
@@ -84,8 +94,8 @@ export function detailPage(name: Name) {
             ← {site.nav[name]}
           </Link>
           <h1 className="mt-4 text-4xl font-bold text-strong">{e.data.title}</h1>
-          {(e.data.timespan || e.data.status) && (
-            <p className="mt-2 text-accent">{[e.data.timespan, e.data.status].filter(Boolean).join(" · ")}</p>
+          {(e.data.timespan || status) && (
+            <p className="mt-2 text-accent">{[e.data.timespan, status].filter(Boolean).join(" · ")}</p>
           )}
           {e.fallback && <NotTranslated text={site.ui.notTranslated} />}
           {e.data.description && <p className="mt-6 text-xl text-ink-200">{e.data.description}</p>}
@@ -112,6 +122,12 @@ export function detailPage(name: Name) {
               {site.ui.readMore} →
             </a>
           )}
+          {name === "projects" && e.data.partners?.length ? (
+            <section className="mt-8">
+              <h2 className="mb-3 text-xl font-semibold text-strong">Partners</h2>
+              <PartnerLogos partners={e.data.partners} large compact clickable overlay={false} />
+            </section>
+          ) : null}
         </article>
       );
     },

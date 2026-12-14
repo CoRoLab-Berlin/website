@@ -4,7 +4,7 @@ description: >-
   Ein transdisziplinäres Labor der BHT für VR/AR, Simulation und
   Mensch-Roboter-Interaktion, ausgestattet mit dem humanoiden Roboter Digit.
 timespan: 2020 - FH-Invest 2020
-status: Laufend
+status: Active
 images:
   - >-
     https://projekt.bht-berlin.de/fileadmin/_processed_/8/d/csm_4.Human.VR.Lab_2288ad2275.jpg

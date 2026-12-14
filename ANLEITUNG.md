@@ -105,10 +105,15 @@ Auf Deutsch dasselbe in `content/de/…` mit **demselben Dateinamen**.
 | `title` | ja | Name |
 | `description` | nein | Kurztext auf der Karte |
 | `timespan` | nein | z. B. `2023 - 2025` (Neueste Projekte stehen oben) |
-| `status` | nein | z. B. `Active`, `Completed` |
+| `status` | nein | `Active` (Laufend) oder `Completed` (Abgeschlossen) in beiden Sprachdateien verwenden |
 | `images` | nein | Liste von Bildern (das erste erscheint auf der Karte) |
+| `partners` | nein | Liste mit `name`, `logo` (Dateipfad unter `public/`) und optionaler `url` je Partner |
 | `link` | nein | externer Link (Button „Read more" auf der Detailseite) |
 | `order` | nein | feste Reihenfolge (kleine Zahl = weiter oben) |
+
+Ein Beispiel für `partners` steht in `templates/project.md`. Die Logos erscheinen auf der
+Projektkarte und am Ende der Detailseite unter „Partners“. Dort öffnet ein Klick auf das Logo
+die Partnerwebsite, wenn eine `url` eingetragen ist.
 
 **Hardware** (`hardware`): `title`, `status`, `image`, `imagePosition`, `order`, `description`.
 

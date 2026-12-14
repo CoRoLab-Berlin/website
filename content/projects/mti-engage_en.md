@@ -7,6 +7,10 @@ timespan: 2015 - 2020
 status: Completed
 images:
   - 'https://www.interaktive-technologien.de/bilder/projekte/mti-engage.jpg'
+partners:
+  - name: Festo
+    logo: images/partners/festo_logo.svg
+    url: https://www.festo.com
 ---
 The junior research group MTI-engAge, formerly headed by [Ivo Boblan](https://www.biorobotiklabor.de/contact_boblan.html), investigates how compliant and resilient control can be implemented in both actuators and supporting structure. Inherent compliance of systems is the key for safe interaction between humans and robots. The way how the total compliance should be divided between the construction and the actuators, is a main subject and mission of the lab.
 

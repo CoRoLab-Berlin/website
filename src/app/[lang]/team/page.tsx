@@ -18,7 +18,9 @@ export default async function Team({ params }: { params: Promise<{ lang: string 
       <div className="mx-auto mt-12 max-w-2xl space-y-14">
         {groups.map((g) => (
           <section key={g.role}>
-            <h2 className="mb-6 text-sm font-semibold uppercase tracking-widest text-accent">{g.role}</h2>
+            <h2 className="mb-6 text-sm font-semibold uppercase tracking-widest text-accent">
+              {section?.data.roleLabels?.[g.role] ?? g.role}
+            </h2>
             <ul className="space-y-5">
               {g.members.map((m) => (
                 <li key={m.slug} className="flex gap-5 rounded-xl border border-ink-800 bg-ink-900/60 p-5">
