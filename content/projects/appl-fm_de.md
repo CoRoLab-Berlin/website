@@ -17,7 +17,7 @@ Im Projekt **Applied Foundation Models (Appl-FM)** an der Berliner Hochschule f�
 
 ## Zielsetzung
 
-Klassische KI-Systeme erfordern für jede neue Aufgabe umfangreiche, manuell annotierte Trainingsdatensätze. Foundation Models—darunter Sprach-, Bild- und multimodale Modelle—bieten eine leistungsfähige Grundlage, stoßen jedoch in spezialisierten technischen und industriellen Umgebungen an Grenzen hinsichtlich Domänenwissen, Recheneffizienz und Verlässlichkeit. Ziel von **Appl-FM** ist es, Methoden für eine effiziente Adaption, Absicherung und Integration dieser Modelle in konkrete Anwendungsszenarien zu entwickeln.
+Klassische KI-Systeme erfordern für jede neue Aufgabe umfangreiche, manuell annotierte Trainingsdatensätze. Foundation Models, darunter Sprach-, Bild- und multimodale Modelle, bieten eine leistungsfähige Grundlage, stoßen jedoch in spezialisierten technischen und industriellen Umgebungen an Grenzen hinsichtlich Domänenwissen, Recheneffizienz und Verlässlichkeit. Ziel von **Appl-FM** ist es, Methoden für eine effiziente Adaption, Absicherung und Integration dieser Modelle in konkrete Anwendungsszenarien zu entwickeln.
 
 ## Forschungsschwerpunkte
 
